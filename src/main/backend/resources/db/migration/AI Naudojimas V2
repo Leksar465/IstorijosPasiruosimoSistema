@@ -1,0 +1,8 @@
+-- DI pagalba: OpenAI Codex ([GPT-6.1 Sol], [2026-10-21–2026-11-16]).
+-- Apimtis: 2020 m. istorijos VBE duomenų INSERT įrašų parengimas.
+-- Pagrindinės užklausos santrauka: „Iš 2020 m. istorijos VBE
+-- ir vertinimo instrukcijos PDF išrinkti užduočių tekstus, atsakymų
+-- variantus, tekstinius šaltinius, teisingus atsakymus ir vertinimo
+-- kriterijus. Atrinktus duomenis pateikti SQL INSERT įrašais
+-- pagal esamą duomenų bazės schemą.“
+-- Autoriaus peržiūra: įrašai sutikrinti su egzamino užduotimis ir oficialia vertinimo instrukcija
